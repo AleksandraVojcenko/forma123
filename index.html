@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт | Обратная связь</title>
+    <!-- Стили для красивого оформления -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-top: 20px;
+            margin-bottom: 40px;
+        }
+        
+        header {
+            background: linear-gradient(90deg, #4776E6 0%, #8E54E9 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .intro-text {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            color: #555;
+            text-align: center;
+            padding: 0 10px;
+        }
+        
+        .form-container {
+            background: #f8f9ff;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+            border: 1px solid #e6e9ff;
+        }
+        
+        .form-title {
+            font-size: 1.5rem;
+            color: #4776E6;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .ya-form-wrapper {
+            display: flex;
+            justify-content: center;
+            min-height: 500px;
+            width: 100%;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px dashed #ddd;
+        }
+        
+        .info-card {
+            flex: 1;
+            min-width: 200px;
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .info-icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #8E54E9;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 0.9rem;
+            padding: 20px;
+            width: 100%;
+        }
+        
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .step {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            width: 180px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .step-number {
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            background: #4776E6;
+            color: white;
+            border-radius: 50%;
+            line-height: 36px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        /* Адаптивность для мобильных устройств */
+        @media (max-width: 768px) {
+            .container {
+                margin-top: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 25px 20px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .info-card {
+                width: 100%;
+            }
+            
+            .ya-form-wrapper iframe {
+                width: 100% !important;
+                min-height: 600px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            header {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Свяжитесь со мной</h1>
+            <p class="subtitle">Есть вопросы или предложения? Напишите мне через форму ниже, и я обязательно отвечу в течение 24 часов.</p>
+        </header>
+        
+        <div class="content">
+            <p class="intro-text">Эта форма создана через Яндекс Формы. Все данные, которые вы введете, будут защищены и отправлены прямо на мою электронную почту. Вы также можете написать мне напрямую, используя контакты ниже.</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-text">Заполните форму</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-text">Нажмите "Отправить"</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-text">Получите ответ на email</div>
+                </div>
+            </div>
+            
+            <div class="form-container">
+                <h2 class="form-title">Форма обратной связи</h2>
+                <div class="ya-form-wrapper">
+                    <!-- ВАША ФОРМА ОТ ЯНДЕКСА -->
+                    <!-- Этот код вставляет готовую форму из Яндекс.Форм -->
+                    <iframe 
+                        src="https://forms.yandex.com/u/692eab961f1eb5a024ef1bdc?iframe=1" 
+                        frameborder="0" 
+                        name="ya-form-692eab961f1eb5a024ef1bdc" 
+                        width="100%" 
+                        height="650"
+                        style="border-radius: 10px;">
+                    </iframe>
+                    <script src="https://forms.yandex.com/_static/embed.js"></script>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <div class="info-card">
+                    <div class="info-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>Ответ придет на указанный вами адрес</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⚡</div>
+                    <h3>Быстрый ответ</h3>
+                    <p>Обычно отвечаю в течение 24 часов</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🔒</div>
+                    <h3>Конфиденциальность</h3>
+                    <p>Ваши данные защищены</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2023 Мой сайт с формой обратной связи. Все права защищены.</p>
+        <p style="margin-top: 10px; font-size: 0.8rem; color: #888;">Форма работает через Яндекс.Формы</p>
+    </footer>
+</body>
+</html>
